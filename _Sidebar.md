@@ -16,3 +16,4 @@
 
 ### 🌐 Quick Links
 - 🐙 [GitHub Repository](https://github.com/marcodem/zentauri)
+- 📖 [Online Documentation (GitHub Pages)](https://marcodem.github.io/zentauri/)
